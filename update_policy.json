@@ -9,5 +9,24 @@
     "full": {
       "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/2.6.6/SurveyDataConverterPro_v2.6.6_setup.exe"
     }
+  },
+  "mobile": {
+    "latest_version": "3.1.1",
+    "latest_build": 311,
+    "min_supported": "3.0.0",
+    "mandatory": false,
+    "release_date": "2026-11-27",
+    "release_notes": [
+      "نسخة تجريبية للتحقق من منظومة التحديث المباشر داخل التطبيق",
+      "التحقق التلقائي من بصمة SHA-256 قبل التثبيت المباشر على أندرويد"
+    ],
+    "files": {
+      "apk": {
+        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
+        "sha256": "3933a87f7e64ef38fbd5505327f5b4b6f295c7c48d07913a1cc2ff7ca9b4aea8",
+        "size": 62792925,
+        "version_code": 311
+      }
+    }
   }
 }
