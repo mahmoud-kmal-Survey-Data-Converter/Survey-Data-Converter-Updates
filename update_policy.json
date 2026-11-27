@@ -17,14 +17,15 @@
     "mandatory": false,
     "release_date": "2026-11-27",
     "release_notes": [
-      "نسخة تجريبية للتحقق من منظومة التحديث المباشر داخل التطبيق",
-      "التحقق التلقائي من بصمة SHA-256 قبل التثبيت المباشر على أندرويد"
+      "اختيار نوع الرسم لكل كود على حدة في إعدادات DXF و KML (خط / 2D Polyline / 3D Polyline / مضلع مغلق / كلاهما معاً)",
+      "إضافة الالتقاط المغناطيسي (Snap) على الخريطة الحية عند قياس المسافة أو المساحة وإضافة نقطة أو حفظ مضلع",
+      "تحديث رابط فيسبوك المطور والتحقق التلقائي من بصمة SHA-256 قبل التثبيت"
     ],
     "files": {
       "apk": {
         "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
-        "sha256": "3933a87f7e64ef38fbd5505327f5b4b6f295c7c48d07913a1cc2ff7ca9b4aea8",
-        "size": 62792925,
+        "sha256": "831bc1bc4a81b64e06ee3da16032e675c1d454620d951681e45f50d0572d19df",
+        "size": 62907673,
         "version_code": 311
       }
     }
