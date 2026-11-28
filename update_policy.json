@@ -19,71 +19,17 @@
     "files": {
       "apk": {
         "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
-        "sha256": "87e90ca7ff1c30a23268cb386ea0058f79d351a936a5eee1483b9216b3e109e1",
-        "size": 64172191,
+        "sha256": "4e54cf2e211463ed7a7b2d6276d13d80b3025a58dbb29bd22535b17622e96830",
+        "size": 69012114,
         "version_code": 311
       }
     },
-    "abis": {
-      "arm64-v8a": {
-        "full": {
-          "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1-arm64-v8a.apk",
-          "sha256": "10cd14a91604ec21dc47b21e4d9e32fe7e7b4bf631740208c9ec687a8adb4d48",
-          "size": 23303589,
-          "version_code": 311
-        },
-        "patches": [
-          {
-            "from_version": "3.1.0",
-            "from_build": 310,
-            "from_sha256": "f8c69be68a5dbc301542d7d5e9e958956cdc3c2d198efdbae9fa7b3538008abc",
-            "target_sha256": "10cd14a91604ec21dc47b21e4d9e32fe7e7b4bf631740208c9ec687a8adb4d48",
-            "target_size": 23303589,
-            "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/patch_v3.1.0_to_v3.1.1-arm64-v8a.patch",
-            "patch_sha256": "aa55f2e29654486329bf5d33f15af74c966d3f9a4692ee0982ebe6093e8ff3dc",
-            "size": 1253020
-          }
-        ]
-      },
-      "armeabi-v7a": {
-        "full": {
-          "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1-armeabi-v7a.apk",
-          "sha256": "35cbfd43a55358020a363d2ca3add37a84d9435c4fbdc7cf1c1850295bcf9438",
-          "size": 21431453,
-          "version_code": 311
-        },
-        "patches": [
-          {
-            "from_version": "3.1.0",
-            "from_build": 310,
-            "from_sha256": "23681307b969c52ecb2ff7b9286f895812e643d6a6a68245dfb87c80ef077355",
-            "target_sha256": "35cbfd43a55358020a363d2ca3add37a84d9435c4fbdc7cf1c1850295bcf9438",
-            "target_size": 21431453,
-            "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/patch_v3.1.0_to_v3.1.1-armeabi-v7a.patch",
-            "patch_sha256": "096b242f57a46d1c1428ad9e19212bfc144bf6af13bb4572c67eb9afe007eaca",
-            "size": 7008886
-          }
-        ]
-      }
-    },
     "release_notes": [
-      "اختيار نوع الرسم لكل كود على حدة في إعدادات DXF و KML (خط / 2D Polyline / 3D Polyline / مضلع مغلق / كلاهما معاً)",
-      "فتح الخريطة الحية مع ملاءمة/تكبير تلقائي على نقاط المشروع أو موقع الموبايل الحي، والتقاط مغناطيسي (Snap) بالضغط المطوّل مع عدسة تصويب",
-      "اختيار إضافة نقاط (فردية أو متتابعة) أو مضلع على الخريطة مع أو بدون جلب المناسيب تلقائياً (DEM / أقرب نقطة)",
-      "نظام التحديثات الذكي عبر Split-per-ABI والباتش الثنائي (تقليل حجم التحديث من ~61 MB إلى ~20 MB أو باتش صغير) مع الرجوع التلقائي للحزمة الكاملة عند أي تعذّر",
-      "الفصل التام بين التحويل الجماعي والتحويل المنفرد، وتفعيل صوت أذكار فتح التطبيق وتحديث رابط فيسبوك"
-    ],
-    "patches": [
-      {
-        "from_version": "3.1.0",
-        "from_build": 310,
-        "from_sha256": "fc05993a9d9510ea7ea688e4f9da0ccc2eb00ab46de0bc834cf88cbb6d9a9ab4",
-        "target_sha256": "87e90ca7ff1c30a23268cb386ea0058f79d351a936a5eee1483b9216b3e109e1",
-        "target_size": 64172191,
-        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Updates/releases/download/mobile-v3.1.1/patch_v3.1.0_to_v3.1.1-universal.patch",
-        "patch_sha256": "77210f85a671dd2d8b8a28480d56a7c4639acae14ccf7df8bcb638bb1083cbd1",
-        "size": 5312028
-      }
+      "خرائط حية مطورة: دبابيس مساحية دقيقة، ارتفاع الكاميرا الحي، سهم التوجيه الديناميكي بالبوصلة مع المسافة بالمتر والكيلومتر، وطلب إذن الموقع",
+      "التقاط مغناطيسي ذكي (Snap) للنقاط والخطوط ومنتصف الأضلاع + أوفسيت موازي للمسار (يمين/يسار/الجهتين) مع اختيار اللون على الخريطة و DXF و KML",
+      "المركز الإسلامي الكامل: حصن المسلم، الأربعون النووية، الأربعون القدسية، رياض الصالحين، الشمائل المحمدية كاملة مع البحث السريع",
+      "مواقيت الصلاة، 5 أصوات أذان عالية عذبة، بوصلة القبلة الحية، و 11 ذكر صوتي عند الفتح وكل مدة يحددها المستخدم",
+      "نظام تحديثات مباشر بالحزمة الكاملة الموثقة (Full APK) والتحقق من البصمة الرقمية SHA-256، وحذف الترافيرس وعامل القياس من الموبايل"
     ]
   }
 }
